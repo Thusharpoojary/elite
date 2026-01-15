@@ -1,3 +1,4 @@
+// code for rotate the array from given point
 class reverse{
     static void reverseArray(int arr[],int d){
        int left=0,right=d-1;
